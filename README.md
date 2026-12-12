@@ -33,7 +33,7 @@ I am obsessed with building and supporting teams that develop great products to 
 
 
 ## Open Source Contributions
-* [**Narwhals**](https://github.com/narwhals-dev/narwhals) — Open-source contribution ([#4182](https://github.com/narwhals-dev/narwhals/pull/4182)).
+* [**Narwhals**](https://github.com/narwhals-dev/narwhals) — ([#4182](https://github.com/narwhals-dev/narwhals/pull/4182)).
 
 
 ## Experience
